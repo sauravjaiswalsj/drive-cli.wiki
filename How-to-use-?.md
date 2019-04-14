@@ -1,7 +1,8 @@
-# Cat
+# cat
 Cat (concatenate) reads data from file and give their content as output.It helps us to create,view,concatenate files.
 
-```$ drive cat 
+```
+$ drive cat 
 Usage: drive cat [OPTIONS] LINK
 
   cat: reads data from file and give their content as output current
@@ -22,3 +23,4 @@ Usage:
     html
     rtf
     odt
+```
